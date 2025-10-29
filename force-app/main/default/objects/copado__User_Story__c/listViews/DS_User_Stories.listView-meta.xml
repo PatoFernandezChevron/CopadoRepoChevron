@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DS_User_Stories</fullName>
+    <columns>NAME</columns>
+    <columns>copado__User_Story_Title__c</columns>
+    <columns>copado__Status__c</columns>
+    <columns>copado__Environment__c</columns>
+    <columns>copado__Release__c</columns>
+    <columns>copado__Project__c</columns>
+    <columns>CREATEDBY_USER</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>LAST_UPDATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>CREATEDBY_USER</field>
+        <operation>contains</operation>
+        <value>karla,Braganza,Bacungan,Mendoza,Marifosque,Calderon,Nuguit</value>
+    </filters>
+    <filters>
+        <field>Instance__c</field>
+        <operation>equals</operation>
+        <value>DS (Downstream)</value>
+    </filters>
+    <filters>
+        <field>copado__Environment__c</field>
+        <operation>contains</operation>
+        <value>cit</value>
+    </filters>
+    <label>DS User Stories</label>
+    <sharedTo>
+        <group>Manila_Fuels_Team</group>
+    </sharedTo>
+</ListView>

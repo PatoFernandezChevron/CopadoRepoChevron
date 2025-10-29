@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Release_Mgr_Review_Completion_Validation</fullName>
+    <active>true</active>
+    <description>Checks to ensure release manager review has been completed before allow a promote and deploy into the Integrate sandbox</description>
+    <errorConditionFormula>AND(  ISPICKVAL(Instance__c, &quot;Lubricants (GSC)&quot;),  Approved_to_Promote_to_Integrate_and_QA__c = FALSE,  Code_Review_Approved__c = TRUE, copado__Promote_and_Deploy__c = TRUE,   RIGHT(copado__Environment__r.Name, 4) = &quot;Test&quot; )</errorConditionFormula>
+    <errorMessage>Release manager review must be completed and approved before you can promote to the Integrate and QA environment. Please click the submit for release manager button to request for release review.</errorMessage>
+</ValidationRule>

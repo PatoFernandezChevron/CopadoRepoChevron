@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Requestor__c</fullName>
+    <description>Submitter of the Remedy incident INC</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Submitter of the Remedy incident INC</inlineHelpText>
+    <label>Customer / Requestor</label>
+    <length>30</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CRM_Central_Service</fullName>
+    <columns>NAME</columns>
+    <columns>copado__User_Story_Title__c</columns>
+    <columns>copado__Environment__c</columns>
+    <columns>copado__Environment_Type__c</columns>
+    <columns>Instance__c</columns>
+    <columns>copado__Release__c</columns>
+    <columns>copado__Status__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>copado__User_Story_Title__c</field>
+        <operation>contains</operation>
+        <value>CRM Central Service Package</value>
+    </filters>
+    <label>CRM Central Service</label>
+</ListView>

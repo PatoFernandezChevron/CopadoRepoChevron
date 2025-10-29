@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Code_Review_Completion_Validation</fullName>
+    <active>true</active>
+    <description>Checks to ensure code review has been completed before allow a promote and deploy.</description>
+    <errorConditionFormula>AND(
+				NOT( $Permission.Bypass_Deploy_Without_Code_Review_Validation_Rule ),
+				ISPICKVAL( Instance__c, &quot;Lubricants (GSC)&quot;) , 
+				Code_Review_Approved__c = FALSE, 
+				copado__Promote_and_Deploy__c = TRUE
+)</errorConditionFormula>
+    <errorMessage>Code review must be completed and approved before you can promote to the Test environment. Please click the submit for code review button to request for code review.</errorMessage>
+</ValidationRule>

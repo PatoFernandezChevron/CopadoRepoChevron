@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Weekly_2023January19_Week2</fullName>
+    <columns>NAME</columns>
+    <columns>copado__User_Story_Title__c</columns>
+    <columns>copado__Environment__c</columns>
+    <columns>copado__Developer__c</columns>
+    <columns>copado__Release__c</columns>
+    <columns>copado__Status__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>copado__Release__c</field>
+        <operation>equals</operation>
+        <value>Weekly_2023January19_Week2</value>
+    </filters>
+    <filters>
+        <field>copado__Environment__c</field>
+        <operation>contains</operation>
+        <value>GSC Prod</value>
+    </filters>
+    <label>Weekly_2023January19_Week2</label>
+</ListView>

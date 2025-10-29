@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CRM_Central</fullName>
+    <columns>NAME</columns>
+    <columns>copado__Promotion__c</columns>
+    <columns>LAST_UPDATE</columns>
+    <columns>UPDATEDBY_USER</columns>
+    <columns>OWNER.FIRST_NAME</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>copado__From_Org__c</field>
+        <operation>contains</operation>
+        <value>gsc</value>
+    </filters>
+    <label>CRM Central</label>
+    <sharedTo>
+        <group>CRM_Central_Code_Review</group>
+    </sharedTo>
+</ListView>

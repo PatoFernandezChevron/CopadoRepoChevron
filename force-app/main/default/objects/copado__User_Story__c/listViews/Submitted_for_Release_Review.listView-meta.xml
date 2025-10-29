@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Submitted_for_Release_Review</fullName>
+    <columns>OWNER.LAST_NAME</columns>
+    <columns>copado__Promote_Change__c</columns>
+    <columns>NAME</columns>
+    <columns>copado__User_Story_Title__c</columns>
+    <columns>copado__Metadata_Types_in_Selection__c</columns>
+    <columns>copado__Developer__c</columns>
+    <columns>copado__Environment__c</columns>
+    <columns>copado__Release__c</columns>
+    <columns>copado__Status__c</columns>
+    <columns>ADO_Story_Number__c</columns>
+    <columns>copado__Manual_Step_Required__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>copado__Status__c</field>
+        <operation>contains</operation>
+        <value>Awaiting Release Manager Approval,Ready for QA Deployment</value>
+    </filters>
+    <filters>
+        <field>copado__Environment__c</field>
+        <operation>notContain</operation>
+        <value>Prod,QA</value>
+    </filters>
+    <label>Submitted for Release Review</label>
+    <sharedTo>
+        <group>Release_Team</group>
+    </sharedTo>
+</ListView>

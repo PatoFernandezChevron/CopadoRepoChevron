@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Submitted_for_Release_Review_Failed</fullName>
+    <columns>OWNER.LAST_NAME</columns>
+    <columns>copado__Promote_Change__c</columns>
+    <columns>NAME</columns>
+    <columns>copado__User_Story_Title__c</columns>
+    <columns>copado__Metadata_Types_in_Selection__c</columns>
+    <columns>copado__Developer__c</columns>
+    <columns>copado__Environment__c</columns>
+    <columns>copado__Release__c</columns>
+    <columns>copado__Status__c</columns>
+    <columns>ADO_Story_Number__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>copado__Status__c</field>
+        <operation>contains</operation>
+        <value>Release Manager Approved,Ready for QA Deployment</value>
+    </filters>
+    <filters>
+        <field>copado__Environment__c</field>
+        <operation>notContain</operation>
+        <value>Prod,QA</value>
+    </filters>
+    <filters>
+        <field>copado__Environment__c</field>
+        <operation>contains</operation>
+        <value>Test</value>
+    </filters>
+    <filters>
+        <field>UPDATEDBY_USER.ALIAS</field>
+        <operation>equals</operation>
+        <value>nath,jchacin</value>
+    </filters>
+    <label>Submitted for Release Review &amp; Failed</label>
+    <sharedTo>
+        <group>Release_Team</group>
+    </sharedTo>
+</ListView>

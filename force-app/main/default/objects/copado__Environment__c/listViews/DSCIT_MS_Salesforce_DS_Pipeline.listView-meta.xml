@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DSCIT_MS_Salesforce_DS_Pipeline</fullName>
+    <columns>NAME</columns>
+    <columns>copado__Org_ID__c</columns>
+    <columns>UPDATEDBY_USER</columns>
+    <columns>LAST_UPDATE</columns>
+    <columns>copado__Last_Refresh_Date__c</columns>
+    <columns>copado__Latest_Deployment__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NAME</field>
+        <operation>equals</operation>
+        <value>DS Sirion Dev,DS DEV ENV,DS CIT DEV,DS TEST ENV,UNTW_DSCLMDEV,DS CIT TEST,DS QA ENV,DS_PROD</value>
+    </filters>
+    <label>DSCIT-MS-Salesforce-DS Pipeline</label>
+    <sharedTo>
+        <group>Release_Team</group>
+    </sharedTo>
+</ListView>

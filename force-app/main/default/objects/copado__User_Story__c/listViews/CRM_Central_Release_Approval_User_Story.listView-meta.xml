@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CRM_Central_Release_Approval_User_Story</fullName>
+    <filterScope>Queue</filterScope>
+    <label>CRM Central Code Review</label>
+    <queue>CRM_Central_Code_Review</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Current_Week</fullName>
+    <columns>NAME</columns>
+    <columns>copado__User_Story_Title__c</columns>
+    <columns>copado__Release__c</columns>
+    <columns>copado__Developer__c</columns>
+    <columns>copado__Environment__c</columns>
+    <columns>copado__Promote_Change__c</columns>
+    <columns>copado__Status__c</columns>
+    <columns>OWNER.FIRST_NAME</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Release_This_Week__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <filters>
+        <field>copado__Project__c</field>
+        <operation>contains</operation>
+        <value>GSC</value>
+    </filters>
+    <filters>
+        <field>copado__Release__c</field>
+        <operation>contains</operation>
+        <value>2025</value>
+    </filters>
+    <label>Current_Week</label>
+</ListView>

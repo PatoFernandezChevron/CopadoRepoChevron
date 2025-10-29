@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Company__c</fullName>
+    <description>To track the company of Requestor</description>
+    <label>Company</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Lubricant</fullName>
+                <default>false</default>
+                <label>Lubricant</label>
+            </value>
+            <value>
+                <fullName>Service center</fullName>
+                <default>false</default>
+                <label>Service center</label>
+            </value>
+            <value>
+                <fullName>Aviation</fullName>
+                <default>false</default>
+                <label>Aviation</label>
+            </value>
+            <value>
+                <fullName>Americas Products</fullName>
+                <default>false</default>
+                <label>Americas Products</label>
+            </value>
+            <value>
+                <fullName>Marine</fullName>
+                <default>false</default>
+                <label>Marine</label>
+            </value>
+            <value>
+                <fullName>Oronite</fullName>
+                <default>false</default>
+                <label>Oronite</label>
+            </value>
+            <value>
+                <fullName>MFG</fullName>
+                <default>false</default>
+                <label>MFG</label>
+            </value>
+            <value>
+                <fullName>Supply &amp; Trade</fullName>
+                <default>false</default>
+                <label>Supply &amp; Trade</label>
+            </value>
+            <value>
+                <fullName>Base Oils</fullName>
+                <default>false</default>
+                <label>Base Oils</label>
+            </value>
+            <value>
+                <fullName>Phoenix</fullName>
+                <default>false</default>
+                <label>Phoenix</label>
+            </value>
+            <value>
+                <fullName>ESM US</fullName>
+                <default>false</default>
+                <label>ESM US</label>
+            </value>
+            <value>
+                <fullName>REG</fullName>
+                <default>false</default>
+                <label>REG</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

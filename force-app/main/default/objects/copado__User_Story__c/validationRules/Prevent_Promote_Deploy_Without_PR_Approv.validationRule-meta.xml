@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Promote_Deploy_Without_PR_Approv</fullName>
+    <active>true</active>
+    <description>Prevents users from setting Promote and Deploy to true when Pull Requests are not approved</description>
+    <errorConditionFormula>AND(
+    NOT( $Permission.Bypass_Deploy_Without_PR_Validation_Rule ),
+				ISPICKVAL( Instance__c, &quot;Lubricants (GSC)&quot;),
+    copado__Promote_and_Deploy__c = true,
+    copado__Pull_Requests_Approved__c = false
+)</errorConditionFormula>
+    <errorMessage>You need first get approved the pull request</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approved_to_Promote_to_Integrate_and_QA__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is updated by an approval process when the release manager approves the code to be promoted to the integration and QA sandbox</description>
+    <label>Approved to Promote to Integrate and QA</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

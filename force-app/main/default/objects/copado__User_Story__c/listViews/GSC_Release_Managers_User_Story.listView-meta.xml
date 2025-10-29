@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>GSC_Release_Managers_User_Story</fullName>
+    <columns>NAME</columns>
+    <columns>copado__User_Story_Title__c</columns>
+    <columns>copado__Developer__c</columns>
+    <columns>copado__Status__c</columns>
+    <columns>copado__Manual_Step_Required__c</columns>
+    <columns>LAST_UPDATE</columns>
+    <columns>copado__Last_Promotion_Date__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>copado__Environment__c</field>
+        <operation>equals</operation>
+    </filters>
+    <label>GSC Release Managers</label>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>
